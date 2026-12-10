@@ -45,7 +45,7 @@ As the learning process continues:
 1. Clone the repository:
    git clone https://github.com/cihat-kose/playwright-java-learning-path.git
 2. Navigate to the project directory:
-   cd playwright-java-learn
+   cd playwright-java-learning-path
 3. Install the necessary dependencies:
    mvn install
 
